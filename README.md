@@ -237,6 +237,20 @@ SHARP_API_BASE_URL=https://sharpapi.com/api/v1
 
 ---
 
+## Links
+
+Learn more about the [Web Scraping API](https://sharpapi.com/en/catalog/utility/web-scraping-api) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [SEO & Social Media Tags Generator API](https://sharpapi.com/en/catalog/ai/seo/seo-social-media-tags-generator)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Support & Feedback
 
 For issues or suggestions, please:
